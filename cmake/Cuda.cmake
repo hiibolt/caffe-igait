@@ -9,7 +9,7 @@ endif ()
 # Fermi (3.2 <= CUDA <= 8)
 # set(FERMI "20 21(20)")
 # Kepler (CUDA >= 5)
-set(KEPLER "35 37") # set(KEPLER "30 35 37") # This crashes with CUDA 10
+set(KEPLER "") # set(KEPLER "30 35 37") # This crashes with CUDA 10
 # Maxwell (CUDA >= 6)
 set(MAXWELL "50 52 53")
 # Pascal (CUDA >= 8)
@@ -19,7 +19,7 @@ set(VOLTA "70 72") # set(VOLTA "70 71 72") # This crashes with CUDA 10
 # Turing (CUDA >= 10)
 set(TURING "75")
 # Ampere (CUDA >= 11)
-set(AMPERE "80 86")
+set(AMPERE "80 86 89 90")
 if (UNIX AND NOT APPLE)
   set(Caffe_known_gpu_archs "${KEPLER} ${MAXWELL} ${PASCAL} ${VOLTA} ${TURING} ${AMPERE}")
   # set(Caffe_known_gpu_archs "${FERMI} ${KEPLER} ${MAXWELL} ${PASCAL} ${VOLTA} ${TURING}")
